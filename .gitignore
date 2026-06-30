@@ -1,0 +1,36 @@
+# Governance
+# Note: .governance/ files ARE committed to repo (they're sacred!)
+# But we ignore intermediate/build artifacts
+
+.governance/.build/
+.governance/*.tmp
+.governance/.cache/
+
+# SDK artifacts
+sdk/dist/
+sdk/build/
+sdk/__pycache__/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+/backend/venv/
+/frontend/node_modules/
+/parser/build/

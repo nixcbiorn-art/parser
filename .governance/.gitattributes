@@ -1,0 +1,11 @@
+# Sacred governance files - IMMUTABLE
+# These files can ONLY be appended to, never modified or deleted
+
+00_PROJECT_RULES.md merge=union
+01_PROJECT_DECISIONS.md merge=union
+02_PROJECT_CHANGELOG.md merge=union
+03_PROJECT_KNOWLEDGE.md merge=union
+04_PROJECT_TECH_DEBT.md merge=union
+
+# Prevent accidental modifications
+*.md diff=sacred
